@@ -1,0 +1,5 @@
+{ "name": "DropConvert", "short_name": "DropConvert", "description": "Photos to PDF, convert images, merge, split, compress, edit pages and sign, all on your phone.",
+  "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#f3f5f9", "theme_color": "#f3f5f9",
+  "icons": [ { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ] }
